@@ -3,16 +3,18 @@
 Writes one short English Bitcoin outlook to /output/entry.txt
 (1-800 characters, UTF-8). The analysis is written from market data
 checked on 7 December 2026: BTC spot price from Binance, US spot ETF
-flows for December 2026 (TFTC/Farside data). No network access at run
-time: the text below is the entry, and the program only writes it out.
-Deterministic: two runs produce the same file.
+flows for December 2026 (TFTC/Farside data), and the 6 Dec short
+squeeze (CoinGlass data via Bitcoin Sistemi). No network access at
+run time: the text below is the entry, and the program only writes
+it out. Deterministic: two runs produce the same file.
 """
 
 import os
 
 ENTRY = (
     "Bitcoin trades at $47,600 on 7 Dec 2026, up 8.3% in a day after "
-    "touching $43,420 \u2014 a sharp bounce, not a trend change. US spot ETFs "
+    "touching $43,420 \u2014 a thin-weekend short squeeze on 6 Dec ($174m of "
+    "shorts liquidated in four hours), not a trend change. US spot ETFs "
     "bled $1.4bn in the first four December sessions (3 Dec alone: "
     "-$716m, the worst since May), after $6.2bn left in November and a "
     "10-day, $4.2bn outflow streak ended only on 2 Dec, when buyers "
